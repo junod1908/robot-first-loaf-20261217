@@ -1,10 +1,7 @@
 #!/usr/bin/env python3
-"""First Slice: A Little Robot Tastes the Bread Mother Baked.
+"""Piggyback Loaf: Heavier Than It Looks.
 
-A friendly mother robot in a blue apron proudly holds a golden
-loaf she just baked while her little robot child tastes the first
-slice, crumbs on its cheeks, more loaves glowing in the open oven
-behind them. The program writes the finished 1024x1024 picture to
+A tiny flour-dusted kitchen robot gives its hilariously lopsided sourdough loaf a piggyback ride across the kitchen, knees buckling under the weight, steam curling from the crust and the open oven glowing behind. The program writes the finished 1024x1024 picture to
 /output/entry.png.
 
 Deterministic: the output is a pure copy of the bundled artwork
