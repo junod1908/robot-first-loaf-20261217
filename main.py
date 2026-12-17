@@ -30,6 +30,19 @@ def main():
     if not os.path.isfile(ASSET):
         sys.stderr.write("missing artwork asset: %s\n" % ASSET)
         return 1
+    with open(ASSET, "rb") as handle:
+        header = handle.read(24)
+    if header[:8] != b"\x89PNG\r\n\x1a\n":
+        sys.stderr.write("artwork asset is not a PNG\n")
+        return 1
+    width = int.from_bytes(header[16:20], "big")
+    height = int.from_bytes(header[20:24], "big")
+    if (width, height) != (1024, 1024):
+        sys.stderr.write("artwork is %dx%d, expected 1024x1024\n" % (width, height))
+        return 1
+    if os.path.getsize(ASSET) > 1048576:
+        sys.stderr.write("artwork exceeds 1 MiB\n")
+        return 1
     dest = output_path()
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
     shutil.copyfile(ASSET, dest)
