@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""First Loaf, Full Heart.
+"""First Slice: A Little Robot Tastes the Bread Mother Baked.
 
-A tiny, earnest kitchen robot dusted in flour proudly hugs a
-hilariously lopsided sourdough loaf bigger than itself. The program
-writes the finished 1024x1024 picture to /output/entry.png.
+A friendly mother robot in a blue apron proudly holds a golden
+loaf she just baked while her little robot child tastes the first
+slice, crumbs on its cheeks, more loaves glowing in the open oven
+behind them. The program writes the finished 1024x1024 picture to
+/output/entry.png.
 
 Deterministic: the output is a pure copy of the bundled artwork
 asset, so two runs write identical bytes. Standard library only.
