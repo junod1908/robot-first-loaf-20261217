@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Whisk Business: One Friendly Robot, One Bowl of Batter.
+"""First Loaf, Full Heart.
 
-A boxy, antennaed kitchen robot in an apron earnestly whisks a bowl
-of batter while muffins bake in the open oven beside it. The program
+A tiny, earnest kitchen robot dusted in flour proudly hugs a
+hilariously lopsided sourdough loaf bigger than itself. The program
 writes the finished 1024x1024 picture to /output/entry.png.
 
 Deterministic: the output is a pure copy of the bundled artwork
