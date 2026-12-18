@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Piggyback Loaf: Heavier Than It Looks.
+"""Proud of the Lean: My Lopsided Loaf.
 
-A tiny flour-dusted kitchen robot gives its hilariously lopsided sourdough loaf a piggyback ride across the kitchen, knees buckling under the weight, steam curling from the crust and the open oven glowing behind. The program writes the finished 1024x1024 picture to
+A tiny flour-dusted kitchen robot with huge earnest eyes and a small apron stands against a plain teal backdrop, both arms raised proudly holding a giant hilariously lopsided sourdough loaf that leans over it, knees bent under the weight. The program writes the finished 1024x1024 picture to
 /output/entry.png.
 
 Deterministic: the output is a pure copy of the bundled artwork
