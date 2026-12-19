@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Proud of the Lean: My Lopsided Loaf.
+"""Heavier Than Me: Still Proud.
 
-A tiny flour-dusted kitchen robot with huge earnest eyes and a small apron stands against a plain teal backdrop, both arms raised proudly holding a giant hilariously lopsided sourdough loaf that leans over it, knees bent under the weight. The program writes the finished 1024x1024 picture to
+A tiny flour-dusted kitchen robot in a tall chef hat and red oven mitts holds a gigantic hilariously lopsided sourdough loaf high above its head like a trophy, knees buckling under the weight, grinning with pride against a plain warm cream backdrop. The program writes the finished 1024x1024 picture to
 /output/entry.png.
 
 Deterministic: the output is a pure copy of the bundled artwork
